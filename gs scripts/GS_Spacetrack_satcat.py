@@ -3,10 +3,10 @@ import csv
 
 def main():
     try:
-        base_url = "https://www.globalsentinel.net"
+        base_url = "https://www.spac-track.org"
         auth_path = "/ajaxauth/login"
-        user_name = "nzl_spoc@globalsentinel.net"
-        password = "Password1234!!!!"  #this will need to be changed on the day
+        user_name = "phil@holdstock.co.nz"
+        password = "FatherDougal123*"  #this will need to be changed on the day
         query = "/basicspacedata/query/class/satcat/format/csv"
 
         session = requests.Session()
@@ -25,7 +25,7 @@ def main():
         # Check if the response is in CSV format
         if "application/csv" in response.headers.get('Content-Type', ''):
             # Specify the CSV file name
-            csv_file = "C:\\Users\\HP\\Desktop\\GS\\GS_Files\\Output\\spacetrack_SATCAT.csv"
+            csv_file = "C:\\Users\\Standalone1\\Desktop\\Launch\\Launch_Dashboard\\Data\\spacetrack_SATCAT.csv"
 
             # Write the response content directly to the CSV file
             with open(csv_file, mode='w', newline='') as file:
